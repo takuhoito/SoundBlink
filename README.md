@@ -49,8 +49,8 @@ device instead, preferring a physical device that it can mute.
    ```
 3. Right-click the menu bar icon and turn on **Launch at Login**.
 
-SoundBlink requires macOS 13 Ventura or later. It is a universal app (Apple
-silicon and Intel).
+SoundBlink requires macOS 13 Ventura or later and is tested on macOS 27. It is
+a universal app (Apple silicon and Intel).
 
 ## Usage
 
